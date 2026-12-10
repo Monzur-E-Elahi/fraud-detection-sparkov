@@ -1,0 +1,17 @@
+check,result
+rows,1852394
+columns (raw),23
+missing values (total cells),0
+duplicate rows (excl. index col),0
+duplicate transaction IDs (trans_num),0
+unique cards (cc_num),999
+unique merchants,693
+categories,14
+states,51
+date range,2019-01-01 to 2020-12-31
+fraud transactions,9651
+fraud rate (%),0.521
+merchant names starting with 'fraud_',1852394
+non-positive amounts,0
+amount max ($),28948.900390625
+amount 99th percentile ($),537.9000244140625

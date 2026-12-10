@@ -1,0 +1,4 @@
+data/*.csv
+outputs/powerbi/transactions_powerbi.csv
+.ipynb_checkpoints/
+__pycache__/

@@ -1,0 +1,13 @@
+{
+  "total_transactions": 1852394,
+  "fraud_transactions": 9651,
+  "fraud_rate_pct": 0.521,
+  "total_amount": 129785332.0,
+  "fraud_amount": 5121413.29,
+  "avg_fraud_amount": 530.66,
+  "avg_legit_amount": 67.65,
+  "night_share_of_fraud_pct": 84.6,
+  "night_share_of_legit_pct": 23.2,
+  "best_model": "LightGBM",
+  "test_fraud_amount": 1133324.68
+}

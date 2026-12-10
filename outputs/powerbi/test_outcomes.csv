@@ -1,0 +1,4 @@
+outcome,transactions,amount
+Fraud missed,253,72659.69
+False alarm,65,31248.56
+Fraud caught,1892,1060664.99
